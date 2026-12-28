@@ -1,6 +1,6 @@
 # Martiniano Hereñú
 
-Desarrollador full stack con foco en backend, en Buenos Aires.
+Software engineer full stack con foco en backend, en Buenos Aires.
 
 En el Club Atlético Vélez Sarsfield desarrollo de punta a punta sistemas internos que el personal usa a diario, con TypeScript, Node.js, React y PostgreSQL. Estudio Ingeniería en Informática en la Universidad de Morón.
 
@@ -33,4 +33,4 @@ TypeScript · Node.js · Express · Next.js · React · PostgreSQL · Prisma · 
 
 ---
 
-*English:* Full stack developer (backend focus) based in Buenos Aires. I build internal systems end to end with TypeScript, Node.js, React and PostgreSQL. Computer Engineering student at Universidad de Morón.
+*English:* Full stack software engineer (backend focus) based in Buenos Aires. I build internal systems end to end with TypeScript, Node.js, React and PostgreSQL. Computer Engineering student at Universidad de Morón.
