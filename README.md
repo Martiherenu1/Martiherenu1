@@ -1,18 +1,36 @@
-# 💫 About Me:
-Sobre mí 👨‍💻<br><br>¡Hola! Soy un programador de 21 años, nacido en Argentina, apasionado por la tecnología y en constante crecimiento. Actualmente curso el 4.º año de Ingeniería en Informática, lo que me brinda una sólida base académica que complemento con proyectos prácticos y aprendizaje autodidacta.<br><br>Me considero una persona curiosa, con muchas ganas de aprender y de sobresalir en el mundo del desarrollo. Disfruto asumir nuevos desafíos y aportar mis ideas en proyectos colaborativos, ya que creo que el intercambio de experiencias es clave para seguir mejorando.<br><br>Mi objetivo es formar parte de equipos innovadores donde pueda aplicar mis conocimientos, adquirir nuevas habilidades y contribuir con soluciones creativas y eficientes.<br><br>💡 Siempre motivado, siempre aprendiendo, siempre construyendo.
+# Martiniano Hereñú
 
+Desarrollador full stack con foco en backend, en Buenos Aires.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/martiniano-andres-herenu/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:martinianoherenu@gmail.com) 
+En el Club Atlético Vélez Sarsfield desarrollo de punta a punta sistemas internos que el personal usa a diario, con TypeScript, Node.js, React y PostgreSQL. Estudio Ingeniería en Informática en la Universidad de Morón.
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Martiherenu1&theme=radical&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Martiherenu1&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Martiherenu1&theme=radical&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+## Lo que hago en el trabajo
+
+El código es privado, así que acá va solo qué problema resuelve cada sistema:
+
+- **Turnos y colas para atención al público.** Tótem, pantalla pública y paneles en tiempo real. Dos puestos nunca toman el mismo turno, gracias a transacciones y `SKIP LOCKED` en PostgreSQL.
+- **Control de acceso.** Valida en el momento si una persona puede entrar. Si una API externa falla, el sistema no habilita a nadie.
+- **Requerimientos de compra integrados con SAP Business One.** Se puede reintentar sin duplicar documentos en SAP.
+- **Agendas de un departamento médico.** La base de datos impide las dobles reservas, y la API está documentada con OpenAPI.
+
+En todos hago el relevamiento, la especificación, el diseño de la base, el desarrollo, las pruebas y el despliegue con Docker.
+
+## Proyectos públicos
+
+| Proyecto | Qué es | Stack |
+| --- | --- | --- |
+| [Vanfull](https://github.com/Martiherenu1/ProyectoVanFull) | Plataforma de reservas de viajes, proyecto de equipo. Hice el agente de IA, que trabaja solo a través de herramientas de la API | Python, FastAPI, PostgreSQL, Flutter |
+| [Reservas de canchas](https://github.com/Martiherenu1/ClubMartinianoHerenu) | App móvil y API, hechas solo | Flutter, FastAPI, PostgreSQL |
+| [Barbería del Oeste](https://github.com/Martiherenu1/ProyectoFinalCoderHousePythonDjango) | Turnos para una barbería, con video demo | Python, Django |
+
+## Stack
+
+TypeScript · Node.js · Express · Next.js · React · PostgreSQL · Prisma · Python · FastAPI · Docker · nginx · Vitest · Playwright
+
+## Contacto
+
+[LinkedIn](https://www.linkedin.com/in/martiniano-andres-herenu/) · martinianoherenu@gmail.com
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Martiherenu1&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+*English:* Full stack developer (backend focus) based in Buenos Aires. I build internal systems end to end with TypeScript, Node.js, React and PostgreSQL. Computer Engineering student at Universidad de Morón.
